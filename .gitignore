@@ -1,0 +1,31 @@
+/build/
+/dist/
+/target/
+*.class
+
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+*.log
+*.tmp
+*.bak
+
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+
+# Maven
+/target/
+
+# Gradle
+/.gradle/
+/build/
+
+
